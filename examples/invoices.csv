@@ -1,0 +1,9 @@
+Vendor,Invoice No,Date,Net,VAT,VAT rate,Total,Currency
+Northwind Cloud Hosting,NW-2041,2026-11-03,60.00,0.00,0%,60.00,USD
+Brandt Bürobedarf,RE-55821,2026-11-07,194.30,36.92,19%,231.22,EUR
+Falcon Print Solutions,FP-118,2026-11-12,780.00,117.00,15%,897.00,SAR
+Brandt Bürobedarf,RE 55821,2026-11-07,194.30,36.92,19%,231.22,EUR
+Ledger Lane Accountants,LL-0097,2026-11-03,350.00,75.00,20%,425.00,GBP
+Al Noor Express Courier,,2026-11-10,,,,26.625,KWD
+Al Noor Express Courier,AN-310,2026-11-10,,,,26.625,KWD
+Northwind Cloud Hosting,NW-2077,2026-11-15,40.00,0.00,0%,45.00,USD
